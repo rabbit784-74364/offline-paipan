@@ -2,7 +2,11 @@ import {
   calculateBazi, calculateZiwei, calculateLiuyao, calculateMeihua, calculateDaliuren, calculateQimen,
 } from '../repos/MingPan/src/index.ts';
 import { Lunar, Solar } from '../repos/MingPan/node_modules/lunar-javascript/lunar.js';
+import { ConverterFactory, Locale } from 'opencc-js/t2cn';
 
+// Preserve the trigram name and normalize the variant used in Liu Ren charts.
+const chartTerms = [['乾', '乾'], ['尅', '克']];
+const toSimplified = ConverterFactory([chartTerms, ...Locale.to.cn[0]]);
 const el = (id) => document.getElementById(id);
 const form = el('chart-form');
 const fields = el('fields');
@@ -164,7 +168,7 @@ form.addEventListener('submit', async event => {
   try {
     const result = await modes[mode].run(new FormData(form));
     if (generation !== runId) return;
-    output = result.text.trim();
+    output = toSimplified(result.text.trim());
     el('chart').textContent = output;
     el('chart').hidden = false;
     el('copy').disabled = false;
@@ -172,7 +176,7 @@ form.addEventListener('submit', async event => {
     el('status').textContent = modes[mode].label;
   } catch (error) {
     if (generation !== runId) return;
-    el('error').textContent = error.message || '排盘失败，请检查输入。';
+    el('error').textContent = toSimplified(error.message || '排盘失败，请检查输入。');
     el('error').hidden = false;
     el('status').textContent = '未生成盘面';
   }

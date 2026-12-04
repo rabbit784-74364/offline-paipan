@@ -76,6 +76,9 @@ function build() {
   mkdirSync(licenses, { recursive: true });
   cpSync(path.join(mingpan, 'LICENSE'), path.join(licenses, 'MingPan-MIT.txt'));
   cpSync(path.join(root, 'licenses', 'Tabler-MIT.txt'), path.join(licenses, 'Tabler-MIT.txt'));
+  const opencc = path.join(root, 'node_modules', 'opencc-js');
+  cpSync(path.join(opencc, 'LICENSE'), path.join(licenses, 'OpenCC-js-LICENSE.txt'));
+  cpSync(path.join(opencc, 'THIRD_PARTY_LICENSES.md'), path.join(licenses, 'OpenCC-js-THIRD-PARTY.md'));
   for (const dir of ['iztro', 'lunar-javascript', 'lunar-lite', 'lunar-typescript', 'dayjs', 'i18next', '@babel/runtime']) {
     const license = path.join(mingpan, 'node_modules', dir, 'LICENSE');
     if (existsSync(license)) cpSync(license, path.join(licenses, `${dir.replaceAll('/', '-').replace('@', '')}-LICENSE.txt`));
