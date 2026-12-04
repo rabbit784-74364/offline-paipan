@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="浏览器内运行的八字、紫微斗数、六爻、梅花易数、大六壬和奇门遁甲排盘。">
+  <meta name="description" content="浏览器内运行的八字、流年运势、紫微斗数、六爻、梅花易数、大六壬和奇门遁甲排盘。">
   <title>离线排盘工作台</title>
   <link rel="icon" href="./mark.svg">
   <link rel="stylesheet" href="./style.css">
-  <script src="./workbench.js?v=1.0.1" defer></script>
+  <script src="./workbench.js?v=1.0.2" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -23,7 +23,7 @@
         <h2 id="mode-title">八字</h2>
         <form id="chart-form">
           <div id="fields"></div>
-          <button type="submit" class="primary">生成排盘</button>
+          <button id="generate" type="submit" class="primary">生成排盘</button>
         </form>
         <p class="error" id="error" role="alert" hidden></p>
       </section>
