@@ -1,8 +1,9 @@
 const { spawnSync } = require('node:child_process');
-const { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } = require('node:fs');
+const { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } = require('node:fs');
 const path = require('node:path');
 const esbuild = require('esbuild');
 const upstream = require('../upstream.json');
+const { renderSpecialistPage } = require('./specialist-pages.cjs');
 
 const root = path.resolve(__dirname, '..');
 const output = path.join(root, 'docs');
@@ -53,21 +54,38 @@ function build() {
   cpSync(path.join(root, 'web', 'public'), output, { recursive: true });
   writeFileSync(path.join(output, '.nojekyll'), '');
 
+  const zhenyiPublic = path.join(zhenyi, 'public');
   const zhenyiOut = path.join(output, 'zhenyi');
-  cpSync(path.join(zhenyi, 'public'), zhenyiOut, { recursive: true });
+  // Remove files shipped by earlier builds so a publish from an existing checkout is clean.
+  const removed = new Set([
+    'robots.txt', 'sitemap.xml', 'workbench-link.js',
+    'assets/deep-generated-art.png', 'assets/deep-generated-art.webp',
+    'assets/deep-mobile-art.jpg', 'assets/deep-reference-art.png',
+    'assets/favicon-optimized.ico', 'assets/favicon-optimized.png', 'assets/favicon.ico', 'assets/favicon.png',
+    'assets/preview-engine.js', 'assets/preview-rules-v3.json', 'assets/zhenyi-config.js',
+    'assets/zhenyi-ai-icon.jpg', 'assets/zhenyi-ai-soft.svg', 'assets/zhenyi-logo-black.png',
+    'assets/zhenyi-logo-horizontal-black.png', 'assets/zhenyi-logo.jpg',
+  ]);
+  for (const file of removed) rmSync(path.join(zhenyiOut, file), { force: true });
+  cpSync(zhenyiPublic, zhenyiOut, {
+    recursive: true,
+    filter: file => !removed.has(path.relative(zhenyiPublic, file).split(path.sep).join('/')),
+  });
   cpSync(path.join(zhenyi, 'licenses'), path.join(zhenyiOut, 'licenses'), { recursive: true });
   cpSync(path.join(zhenyi, 'LICENSE'), path.join(zhenyiOut, 'licenses', 'Zhenyi-MIT.txt'));
   cpSync(path.join(zhenyi, 'THIRD_PARTY_NOTICES.md'), path.join(zhenyiOut, 'licenses', 'THIRD_PARTY_NOTICES.md'));
   for (const page of ['index.html', 'result.html']) {
-    const file = path.join(zhenyiOut, page);
-    const html = readFileSync(file, 'utf8')
-      .replace(/^@import url\("https:\/\/fonts\.googleapis\.com\/[^"\n]+"\);\r?\n/gm, '')
-      .replace('<script src="./assets/zhenyi-config.js"></script>',
-        '<script src="./browser-api.js"></script>\n<script src="./assets/zhenyi-config.js"></script>\n' +
-        '<script src="./workbench-link.js" defer></script>');
-    writeFileSync(file, html);
+    const html = readFileSync(path.join(zhenyiPublic, page), 'utf8');
+    writeFileSync(path.join(zhenyiOut, page), renderSpecialistPage(html, page));
   }
-  cpSync(path.join(root, 'web', 'zhenyi-back.js'), path.join(zhenyiOut, 'workbench-link.js'));
+  const manifest = JSON.parse(readFileSync(path.join(zhenyiPublic, 'manifest.webmanifest'), 'utf8'));
+  Object.assign(manifest, {
+    name: '专业八字 | 离线排盘工作台',
+    short_name: '专业八字',
+    id: './index.html',
+    icons: [{ src: '../mark.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }],
+  });
+  writeFileSync(path.join(zhenyiOut, 'manifest.webmanifest'), `${JSON.stringify(manifest, null, 2)}\n`);
   cpSync(path.join(zhenyi, 'public', 'assets', 'tabler', 'hexagon-3d.svg'), path.join(output, 'mark.svg'));
   bundle('web/workbench.js', 'workbench.js');
   bundle('web/zhenyi-api.js', 'zhenyi/browser-api.js');

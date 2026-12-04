@@ -15,6 +15,18 @@ $env:CGO_ENABLED = '0'
 go build -trimpath -o (Join-Path $stage 'OfflinePaipan.exe') (Join-Path $root 'launcher\main.go')
 if ($LASTEXITCODE -ne 0) { throw 'Failed to build OfflinePaipan.exe.' }
 
+$stagedSite = Join-Path $stage 'docs'
+if (Test-Path -LiteralPath $stagedSite) {
+    $stageDir = Get-Item -LiteralPath $stage
+    $artifactsDir = Get-Item -LiteralPath $artifacts
+    $site = Get-Item -LiteralPath $stagedSite
+    $reparsePoint = [IO.FileAttributes]::ReparsePoint
+    if ($site.Parent.FullName -ne $stageDir.FullName -or $stageDir.Parent.FullName -ne $artifactsDir.FullName -or
+        (($site.Attributes -bor $stageDir.Attributes -bor $artifactsDir.Attributes) -band $reparsePoint)) {
+        throw 'Refusing to replace an unexpected staging directory.'
+    }
+    Remove-Item -LiteralPath $site.FullName -Recurse -Force
+}
 Copy-Item -LiteralPath (Join-Path $root 'docs') -Destination $stage -Recurse -Force
 Copy-Item -LiteralPath (Join-Path $root 'README.md') -Destination $stage -Force
 Compress-Archive -LiteralPath $stage -DestinationPath $archive -Force

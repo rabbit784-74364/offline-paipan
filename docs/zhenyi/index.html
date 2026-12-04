@@ -1,56 +1,34 @@
-<!doctype html>
-<html lang="zh-CN">
-<head>
-<meta charset="UTF-8">
+<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f4f4f4">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="真一排盘">
-<link rel="icon" href="./assets/favicon-optimized.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="256x256" href="./assets/favicon-optimized.png">
-<link rel="apple-touch-icon" sizes="256x256" href="./assets/favicon-optimized.png">
+<meta name="apple-mobile-web-app-title" content="专业八字">
+
+
+
 <link rel="manifest" href="./manifest.webmanifest">
-<title>真一免费排盘｜八字排盘、真太阳时、神煞大运流年</title>
-<meta name="description" content="真一免费八字排盘工具，支持公历农历、真太阳时、四柱八字、十神藏干、神煞、大运流年等专业排盘功能，无需登录即可使用。">
-<meta name="keywords" content="真一免费排盘,八字排盘,免费八字排盘,四柱排盘,真太阳时,八字命盘,十神,神煞,大运,流年">
-<meta name="author" content="真一 ZHENYI">
+<title>专业八字 | 离线排盘工作台</title>
+<meta name="description" content="支持公历、农历、四柱直排、真太阳时及大运流年的本地八字排盘工具。">
+
+
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
-<link rel="canonical" href="https://pcbz.zhenyi.hk/">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:site_name" content="真一 ZHENYI">
-<meta property="og:url" content="https://pcbz.zhenyi.hk/">
-<meta property="og:title" content="真一免费排盘｜专业八字排盘与真太阳时">
-<meta property="og:description" content="真一免费八字排盘工具，支持真太阳时、四柱、十神、藏干、神煞、大运与流年。">
-<meta property="og:image" content="https://pcbz.zhenyi.hk/assets/zhenyi-logo.jpg">
-<meta property="og:image:alt" content="真一八字排盘">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:url" content="https://pcbz.zhenyi.hk/">
-<meta name="twitter:title" content="真一免费排盘｜专业八字排盘与真太阳时">
-<meta name="twitter:description" content="真一免费八字排盘工具，支持真太阳时、四柱、十神、藏干、神煞、大运与流年。">
-<meta name="twitter:image" content="https://pcbz.zhenyi.hk/assets/zhenyi-logo.jpg">
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"WebApplication",
-  "name":"真一免费八字排盘",
-  "alternateName":"真一八字排盘",
-  "applicationCategory":"LifestyleApplication",
-  "operatingSystem":"Web",
-  "url":"https://pcbz.zhenyi.hk/",
-  "image":"https://pcbz.zhenyi.hk/assets/zhenyi-logo.jpg",
-  "inLanguage":"zh-CN",
-  "isAccessibleForFree":true,
-  "description":"真一免费八字排盘工具，支持公历农历、真太阳时、四柱八字、十神藏干、神煞、大运流年等专业排盘功能。",
-  "featureList":["公历与农历排盘","真太阳时校正","四柱八字与十神藏干","神煞查询","大运与流年"],
-  "publisher":{
-    "@type":"Organization",
-    "name":"真一 ZHENYI",
-    "url":"https://www.zhenyi.org"
-  }
-}
-</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <style>
 :root{--gold:#b69a61;--gold2:#9f8248;--ink:#151515;--muted:#b5b5b5;--line:#eeeeee;--bg:#f4f4f4;font-family:"Noto Serif SC",Songti SC,SimSun,serif;color:var(--ink)}
 *{box-sizing:border-box}html,body{margin:0;min-width:320px;background:var(--bg)}body{min-height:100dvh}button,input{font:inherit}button{cursor:pointer;-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}
@@ -189,19 +167,19 @@
     input,select,textarea{font-size:16px!important}
   }
 </style>
-</head>
+<link rel="icon" type="image/svg+xml" href="../mark.svg"><style>.mobile-product-nav{grid-template-columns:repeat(2,minmax(0,1fr))}</style></head>
 <body>
 <div class="app">
-<aside class="pc-home-sidebar" aria-label="真一八字排盘导航">
-  <div class="pc-brand"><img class="pc-logo-mark" src="./assets/zhenyi-logo-horizontal-black.png" alt="真一"><div class="pc-brand-copy"><strong>八字排盘</strong><span>ZHENYI PAIPAN</span></div></div>
+<aside class="pc-home-sidebar" aria-label="专业八字导航">
+  <div class="pc-brand"><img class="pc-logo-mark" src="../mark.svg" alt=""><div class="pc-brand-copy"><strong>专业八字</strong><span>离线排盘工作台</span></div></div>
   <nav class="pc-nav"><a class="active" href="./index.html">八字排盘</a><a href="#savedCharts">已保存命盘</a></nav>
-  <div class="pc-sidebar-bottom"><a data-site-home href="https://www.zhenyi.org">← 返回真一官网</a></div>
+  <div class="pc-sidebar-bottom"><a data-site-home="" href="../index.html">返回排盘工作台</a></div>
 </aside>
 <div class="home-workspace">
-<header class="mobile-brand"><div class="brand-copy"><img class="brand-logo" src="./assets/zhenyi-logo-horizontal-black.png" alt="真一"><strong>八字排盘</strong></div><div class="mobile-brand-actions"><button id="zyFontFloat" class="zy-font-float" type="button" aria-label="字体设置"><img src="./assets/icon-font-t.svg" alt="" aria-hidden="true"></button><a data-site-home href="https://www.zhenyi.org">返回官网</a></div></header>
-<button id="back" hidden type="button"></button>
+<header class="mobile-brand"><div class="brand-copy"><img class="brand-logo" src="../mark.svg" alt=""><strong>专业八字</strong></div><div class="mobile-brand-actions"><button id="zyFontFloat" class="zy-font-float" type="button" aria-label="字体设置"><img src="./assets/icon-font-t.svg" alt="" aria-hidden="true"></button><a data-site-home="" href="../index.html">返回排盘工作台</a></div></header>
+<button id="back" hidden="" type="button"></button>
 <main id="paipanHome" class="content">
-<div class="home-intro"><div><h1>八字排盘</h1><p>无需登录，即可完成专业四柱排盘与真太阳时校正</p></div><span class="free-badge">真一官方免费工具</span></div>
+<div class="home-intro"><div><h1>八字排盘</h1><p>无需登录，即可完成专业四柱排盘与真太阳时校正</p></div></div>
 <div class="home-grid">
 <section class="form-card">
   <div class="line name-line"><span class="line-label">姓名</span><input id="name" name="bazi-display-name" maxlength="12" autocomplete="new-password" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="请输入姓名"></div>
@@ -211,7 +189,7 @@
     <div class="line"><span class="line-label">出生地点<span id="placeRequiredNote" class="required-note">(真太阳时开启时必填)</span></span><button id="placeBtn" class="pick-btn" type="button"><span id="placeText" class="value placeholder">请选择出生地点</span><i class="arrow"></i></button></div>
     <div class="line save-line"><span class="save-label"><b>真太阳时</b><small>默认开启；关闭后按输入时间排盘</small></span><button id="solarSwitch" class="switch on" type="button" role="switch" aria-checked="true"></button></div>
   </div>
-  <div id="pillarFields" class="pillar-fields" hidden>
+  <div id="pillarFields" class="pillar-fields" hidden="">
     <div class="pillar-grid">
       <button class="pillar-pick" type="button" data-pillar-key="year"><small>年柱</small><b id="pillarYearText">甲子</b></button>
       <button class="pillar-pick" type="button" data-pillar-key="month"><small>月柱</small><b id="pillarMonthText">丙寅</b></button>
@@ -238,25 +216,22 @@
 <div class="data-note">出生地点支持全国省 / 市 / 区县三级选择与搜索</div>
 </aside></div></main>
 </div>
-<nav class="mobile-product-nav" aria-label="真一产品导航">
-  <a class="active" href="./index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5"/><path d="M6.5 9.5V20h11V9.5"/></svg><span>首页</span></a>
-  <a id="mobilePaipanNav" class="disabled" aria-disabled="true" href="#paipanHome"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg><span>排盘</span></a>
-  <a id="mobileIntroNav" class="disabled" aria-disabled="true" href="./result.html#deep"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a5 5 0 0 1 5 5c0 1.56-.7 2.96-1.4 3.88-.87.72-1.4 1.77-1.4 2.9V16h-3.6v-.72c0-1.12-.52-2.19-1.38-2.93A5 5 0 0 1 7 8.5a5 5 0 0 1 5-5Z"/><path d="M9.5 19h5"/><path d="M10.5 21h3"/></svg><span>解析</span></a>
+<nav class="mobile-product-nav" aria-label="排盘导航">
+  <a class="" href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5"></path><path d="M6.5 9.5V20h11V9.5"></path></svg><span>工作台</span></a>
+  <a id="mobilePaipanNav" class="active" href="#paipanHome"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"></rect><rect x="14" y="4" width="6" height="6" rx="1"></rect><rect x="4" y="14" width="6" height="6" rx="1"></rect><rect x="14" y="14" width="6" height="6" rx="1"></rect></svg><span>排盘</span></a>
+
 </nav>
 </div>
 <div id="timeMask" class="mask" aria-hidden="true"><section class="sheet"><div class="sheet-head"><button data-close="timeMask" type="button">取消</button><b>选择出生时间</b><button id="timeConfirm" class="ok" type="button">确定</button></div><div id="lunarTool" class="lunar-tool"><span>当前为农历日期</span><span>闰月</span><button id="leapSwitch" class="switch" type="button"></button></div><div class="wheels"><div id="yearWheel" class="wheel"></div><div id="monthWheel" class="wheel"></div><div id="dayWheel" class="wheel"></div><div id="hourWheel" class="wheel"></div><div id="minuteWheel" class="wheel"></div></div></section></div>
-<div id="placeMask" class="mask" aria-hidden="true"><section class="sheet place-sheet"><div class="sheet-head"><button data-close="placeMask" type="button">取消</button><b>选择出生地区</b><button id="clearPlace" type="button">清空</button></div><div class="place-search"><label class="search-box"><i class="search-icon"></i><input id="placeSearch" autocomplete="off" placeholder="搜索省 / 市 / 区县，如：余杭区"></label></div><div class="place-tabs" id="placeTabs"><button class="place-tab active" data-step="province" type="button"><span id="provinceTab">省份</span></button><button class="place-tab" data-step="city" type="button"><span id="cityTab">城市</span></button><button class="place-tab" data-step="area" type="button"><span id="areaTab">区县</span></button></div><div id="placeBreadcrumb" class="place-breadcrumb">请选择出生省份</div><div id="placeList" class="place-list"></div><div class="place-foot"><div id="selectedPath" class="selected-path">未选择地区</div><button id="manualPlaceEntry" class="manual-place-entry" type="button">海外 / 手动经纬度与时区</button><button id="placeConfirm" class="place-confirm" type="button" disabled>确定</button></div></section></div>
+<div id="placeMask" class="mask" aria-hidden="true"><section class="sheet place-sheet"><div class="sheet-head"><button data-close="placeMask" type="button">取消</button><b>选择出生地区</b><button id="clearPlace" type="button">清空</button></div><div class="place-search"><label class="search-box"><i class="search-icon"></i><input id="placeSearch" autocomplete="off" placeholder="搜索省 / 市 / 区县，如：余杭区"></label></div><div class="place-tabs" id="placeTabs"><button class="place-tab active" data-step="province" type="button"><span id="provinceTab">省份</span></button><button class="place-tab" data-step="city" type="button"><span id="cityTab">城市</span></button><button class="place-tab" data-step="area" type="button"><span id="areaTab">区县</span></button></div><div id="placeBreadcrumb" class="place-breadcrumb">请选择出生省份</div><div id="placeList" class="place-list"></div><div class="place-foot"><div id="selectedPath" class="selected-path">未选择地区</div><button id="manualPlaceEntry" class="manual-place-entry" type="button">海外 / 手动经纬度与时区</button><button id="placeConfirm" class="place-confirm" type="button" disabled="">确定</button></div></section></div>
 <div id="manualPlaceMask" class="mask" aria-hidden="true"><section class="sheet manual-place-sheet"><div class="sheet-head"><button data-close="manualPlaceMask" type="button">取消</button><b>手动出生地点</b><button id="manualPlaceClear" type="button">清空</button></div><div class="manual-place-body"><label class="manual-field"><span>地点名称</span><input id="manualRegion" autocomplete="off" placeholder="例如：New York, USA"></label><label class="manual-field"><span>经度（东经为正，西经为负）</span><input id="manualLongitude" inputmode="decimal" placeholder="例如：-74.0060"></label><label class="manual-field"><span>纬度（选填）</span><input id="manualLatitude" inputmode="decimal" placeholder="例如：40.7128"></label><label class="manual-field"><span>IANA 时区</span><input id="manualTimezone" autocomplete="off" placeholder="例如：America/New_York"></label><p class="manual-help">海外出生建议填写 IANA 时区，系统会按出生当日的历史时区与夏令时解析当地民用时间，再计算真太阳时。中国大陆地区仍使用上方省市区选择。</p><button id="manualPlaceSave" class="manual-place-save" type="button">使用此地点</button></div></section></div>
 <div id="groupMask" class="mask" aria-hidden="true"><section class="sheet group-sheet"><div class="sheet-head"><button data-close="groupMask" type="button">取消</button><b>选择分组</b><span style="width:48px"></span></div><div id="groupList" class="group-list"><button class="active" data-group="全部" type="button">全部</button><button data-group="家人" type="button">家人</button><button data-group="朋友" type="button">朋友</button><button data-group="客户" type="button">客户</button></div></section></div>
 <div id="pillarMask" class="mask" aria-hidden="true"><section class="sheet pillar-sheet"><div class="sheet-head"><button data-close="pillarMask" type="button">取消</button><b id="pillarPickerTitle">选择四柱</b><span style="width:48px"></span></div><div id="pillarList" class="pillar-list"></div></section></div>
 <div id="toast" class="toast"></div>
 <script src="./browser-api.js"></script>
-<script src="./assets/zhenyi-config.js"></script>
-<script src="./workbench-link.js" defer></script>
 <script src="./assets/china-regions.js"></script>
 <script>
 const $=id=>document.getElementById(id), pad=n=>String(n).padStart(2,'0');
-const ZHENYI_SITE_URL=window.ZHENYI_CONFIG?.SITE_URL||'https://www.zhenyi.org';document.querySelectorAll('[data-site-home]').forEach(a=>a.href=ZHENYI_SITE_URL);
 const lunarMonths=['正月','二月','三月','四月','五月','六月','七月','八月','九月','十月','冬月','腊月'];
 const lunarDays=['初一','初二','初三','初四','初五','初六','初七','初八','初九','初十','十一','十二','十三','十四','十五','十六','十七','十八','十九','二十','廿一','廿二','廿三','廿四','廿五','廿六','廿七','廿八','廿九','三十'];
 const stems10=['甲','乙','丙','丁','戊','己','庚','辛','壬','癸'],branches12=['子','丑','寅','卯','辰','巳','午','未','申','酉','戌','亥'];
@@ -269,7 +244,7 @@ function toast(text){const e=$('toast');e.textContent=text;e.classList.add('show
 function showMask(id){$(id).classList.add('show');$(id).setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
 function hideMask(id){$(id).classList.remove('show');$(id).setAttribute('aria-hidden','true');document.body.style.overflow=''}
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>hideMask(b.dataset.close));document.querySelectorAll('.mask').forEach(m=>m.onclick=e=>{if(e.target===m)hideMask(m.id)});
-$('back').onclick=()=>history.length>1?history.back():void 0;
+$('back').onclick=()=>location.href='../index.html';
 function daysInMonth(y,m){return new Date(y,m,0).getDate()}function dateValue(){return `${state.year}-${pad(state.month)}-${pad(state.day)}`}function timeValue(){return `${pad(state.hour)}:${pad(state.minute)}`}
 function pillarText(){return `${state.pillars.year}　${state.pillars.month}　${state.pillars.day}　${state.pillars.hour}`}
 function displayBirth(){if(state.calendar==='pillars')return `四柱 ${pillarText()}`;return state.calendar==='lunar'?`农历 ${state.year}年${state.isLeap?'闰':''}${lunarMonths[state.month-1]}${lunarDays[state.day-1]} ${timeValue()}`:`${dateValue()} ${timeValue()}`}
@@ -314,7 +289,6 @@ $('manualPlaceEntry').onclick=()=>{hideMask('placeMask');$('manualRegion').value
 $('manualPlaceClear').onclick=()=>{$('manualRegion').value='';$('manualLongitude').value='';$('manualLatitude').value='';$('manualTimezone').value=''};
 $('manualPlaceSave').onclick=()=>{const region=$('manualRegion').value.trim(),lng=Number($('manualLongitude').value),latRaw=$('manualLatitude').value.trim(),lat=latRaw===''?null:Number(latRaw),tz=$('manualTimezone').value.trim();if(!region){toast('请填写地点名称');return}if(!Number.isFinite(lng)||lng<-180||lng>180){toast('经度应在 -180 到 180 之间');return}if(lat!==null&&(!Number.isFinite(lat)||lat<-90||lat>90)){toast('纬度应在 -90 到 90 之间');return}if(!tz||(tz!=='UTC'&&!tz.includes('/'))){toast('请填写 IANA 时区，例如 America/New_York 或 UTC');return}state.province=state.city=state.area=null;state.region=region;state.manualRegion=region;state.longitude=lng;state.latitude=lat;state.timezoneId=tz;state.coordQuality='manual';hideMask('manualPlaceMask');syncUI();refreshQuick()};
 $('saveSwitch').onclick=()=>{state.save=!state.save;syncUI()};$('solarSwitch').onclick=()=>{state.useTrueSolarTime=!state.useTrueSolarTime;syncUI();refreshQuick()};
-const mobilePaipanNav=$('mobilePaipanNav');if(mobilePaipanNav)mobilePaipanNav.onclick=e=>{e.preventDefault()};const mobileIntroNav=$('mobileIntroNav');if(mobileIntroNav)mobileIntroNav.onclick=e=>{e.preventDefault()};
 function cleanNumeric(id){return String($(id).value||'').replace(/\D/g,'')}
 ['directBirthYear','directQiyunYear','directQiyunMonth'].forEach(id=>$(id).addEventListener('input',()=>{$(id).value=cleanNumeric(id)}));
 function payload(){const common={name:$('name').value.trim(),gender:state.gender,group:selectedGroup};if(state.calendar==='pillars')return{...common,input_mode:'pillars',direct_pillars:{...state.pillars},direct_birth_year:cleanNumeric('directBirthYear'),direct_qiyun_year:cleanNumeric('directQiyunYear'),direct_qiyun_month:cleanNumeric('directQiyunMonth')};return{...common,input_mode:'datetime',is_lunar:state.calendar==='lunar',is_leap:state.isLeap,birthday:dateValue(),birth_time:timeValue(),use_true_solar_time:state.useTrueSolarTime,birth_region:hasBirthPlace()?displayRegion():'',longitude:state.longitude,latitude:state.latitude,timezone_id:state.timezoneId||'',timezone_offset:state.timezoneOffset,coord_quality:state.coordQuality||'',area_code:state.area?.c||''}}
@@ -340,7 +314,7 @@ async function refreshQuick(){const now=new Date(),token=++quickToken;$('quickTi
 $('quickNow').onclick=()=>{if(state.useTrueSolarTime&&!hasBirthPlace()){toast('已启用真太阳时，请先选择出生地点');copyCurrentToDraft();renderPlacePicker();showMask('placeMask');return}const now=new Date(),cp=currentCivilParts(now,hasBirthPlace()?state.timezoneId:'');state.calendar='solar';state.isLeap=false;state.year=cp.year;state.month=cp.month;state.day=cp.day;state.hour=cp.hour;state.minute=cp.minute;[...$('calendar').querySelectorAll('button')].forEach(b=>b.classList.toggle('active',b.dataset.value==='solar'));buildWheels();syncUI();setTimeout(()=>$('submit').click(),50)};
 buildWheels();syncUI();renderSavedProfiles();refreshQuick();setInterval(refreshQuick,60000);
 </script>
-<div id="zyFontPanel" class="zy-font-panel" hidden>
+<div id="zyFontPanel" class="zy-font-panel" hidden="">
   <div class="zy-font-dialog" role="dialog" aria-modal="false" aria-labelledby="zyFontTitle">
     <div class="zy-font-head"><b id="zyFontTitle">字体调整</b><button id="zyFontClose" type="button" aria-label="关闭">×</button></div>
     <div class="zy-font-options">
@@ -362,4 +336,5 @@ buildWheels();syncUI();renderSavedProfiles();refreshQuick();setInterval(refreshQ
 })();
 </script>
 <script src="./assets/ios-install-hint.js"></script>
+
 </body></html>
