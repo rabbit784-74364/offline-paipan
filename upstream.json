@@ -1,0 +1,9 @@
+{
+  "MingPan": {"repo":"Jam0731/MingPan","ref":"c7b314993a7b8820c5dfd1826952961296e4e4b2","license":"MIT"},
+  "Zhenyi-bazi": {"repo":"ZHENYI-ORG/Zhenyi-bazi","ref":"383a726437a81db2b87eed517ef5e6ccd30b7bd4","license":"MIT"},
+  "iztro": {"repo":"SylarLong/iztro","ref":"99c99904e6d0c260a42a2ba0c9d45f7c34c60b01","license":"MIT"},
+  "lunar-javascript": {"repo":"6tail/lunar-javascript","ref":"5c92e62c904ba5cc0b62f032796aeef433702268","license":"MIT"},
+  "lunar-python": {"repo":"6tail/lunar-python","ref":"1645ad3b3653635e5cb31b0c6df22b5e4298f8ce","license":"MIT"},
+  "jishiyu": {"repo":"chxb/jishiyu","ref":"18d1e5f629a5231f95b265182b47f870f41d2786","license":"AGPL-3.0 with separately licensed components"},
+  "TianJi": {"repo":"AbelardZ/TianJi","ref":"8eea94a8be21e8494efe63b532e65ebd644846a3","license":null}
+}

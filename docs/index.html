@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="浏览器内运行的八字、紫微斗数、六爻、梅花易数、大六壬和奇门遁甲排盘。">
+  <title>离线排盘工作台</title>
+  <link rel="icon" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./workbench.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap bar-content">
+      <div class="brand"><img src="./mark.svg" width="29" height="29" alt=""><h1>离线排盘工作台</h1></div>
+      <a class="specialty" href="./zhenyi/index.html">真一专业八字 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="wrap">
+    <nav aria-label="盘种" id="modes"></nav>
+    <div class="workspace">
+      <section class="inputs" aria-labelledby="mode-title">
+        <h2 id="mode-title">八字</h2>
+        <form id="chart-form">
+          <div id="fields"></div>
+          <button type="submit" class="primary">生成排盘</button>
+        </form>
+        <p class="error" id="error" role="alert" hidden></p>
+      </section>
+      <section class="result" aria-labelledby="result-title">
+        <header class="result-bar">
+          <h2 id="result-title">盘面</h2>
+          <div class="actions">
+            <button id="copy" type="button" disabled>复制</button>
+            <button id="download" type="button" disabled>下载</button>
+          </div>
+        </header>
+        <p id="status" role="status">待排盘</p>
+        <pre id="chart" tabindex="0" hidden></pre>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap footer">
+    <span>计算在此浏览器内完成 · 默认使用北京时间</span>
+    <a href="https://github.com/rabbit784-74364/offline-paipan">源码与离线下载</a>
+  </footer>
+</body>
+</html>
